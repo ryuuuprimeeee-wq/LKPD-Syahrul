@@ -1,0 +1,97 @@
+<html>
+<head>
+<title>LKPD 5</title>
+</head>
+	<body>
+		<script>
+			//LKPD 5 No 1 For//
+				for (let A = 1; A <= 10; A++) {
+					console.log (A)
+				}
+				
+				for (let B = 1; B<=15; B++){
+					if (B % 2 == 0 ) {
+						console.log ("ini adalah genap", B)
+					}else {
+						console.log ("ini adalah  ganjil", B)
+					}
+				}
+				
+			//LKPD No 1 While//
+				let C = 1 
+					while (C <= 9) {
+					   if (C % 2 == 0) {
+						console.log ("genap", C);
+						}else {
+							console.log ("ganjil", C)
+						}
+						C++;
+					}
+			
+			//LKPD No 1 do-while//
+				let  D = 1;
+					do {
+					  if ( D % 2 == 0) {
+						console.log ("genapp", D);
+						}else {
+							console.log ("ganjill", D)
+						}
+						D++;
+					}while(D <= 11);
+			
+			
+			//tahun kabisat//
+				/*for (let tahun = 1600; tahun <= 2025;tahun++){
+					if (tahun % 4 == 0)  {
+						if (tahun % 100 == 0) {
+							if (tahun % 400 == 0) {
+								console.log ("tahun kabisat", tahun)
+							}
+						}
+					} else {
+						console.log ("bukan tahun kabisat", tahun)
+					}
+				}*/
+				
+			//while tahun kabisat //
+			let tahun = 1600;
+				while ( tahun <= 2025 ) {
+					if (tahun % 4 == 0) {
+
+				if (tahun % 100 == 0) {
+
+			if (tahun % 400 == 0) {
+				console.log("tahun kabisat", tahun);
+			} else {
+				console.log("bukan tahun kabisat", tahun);
+				}
+
+			} else {
+				console.log("tahun kabisat", tahun); //dibagi 4 tapi tidak seratus
+				}
+
+			} else {
+				console.log("bukan tahun kabisat", tahun); //tidak dibagi 4
+				}	
+
+			tahun++;
+			}
+
+			//do while tahun kabisat//
+			//do-while tahun kabisat//
+					let tahun = 1600;
+						do {
+						  if (tahun % 400 == 0) {
+							console.log("tahun kabisat", tahun)
+						  } else if (tahun % 100 == 0) {
+							console.log("bukan tahun kabisat", tahun)
+						  } else if (tahun % 4 == 0) {
+							console.log("tahun kabisat", tahun)
+						  } else {
+							console.log("bukan tahun kabisat", tahun)
+						  }
+						  tahun++;
+						} while (tahun <= 2025) 
+
+		</script>
+	</body>
